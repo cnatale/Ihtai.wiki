@@ -39,7 +39,6 @@ Say, for example, we want to give our IHTAI instance a drive that measures nearn
         cycle: function(stm,dt){
             this.prevDist = this.dist;
             this.dist = Math.min( roundToNearest( 3, getDist(head, box) ), 998);
-            //console.log('cycle dist: ' + this.dist);
             return this.dist;
         }.bind(this),
         undo:function(){         
