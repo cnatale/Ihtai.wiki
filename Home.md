@@ -30,4 +30,4 @@ For a unique experience (as represented by a cluster), the memorizer builds a hi
 The end state with the lowest score (closest to the ideal state) for a particular stimuli combination is selected. The action an agent carried out after its current state on the path to this lowest score DIOS is returned. Thus, an IHTAI agent is able to act in a way that, based on its experience, will most likely lead to the lowest possible drive state. This information is stored in a min-heap keyed on scores, allowing for quick access.
 
 ## [Theory](#theory)
-IHTAI is an attempt to model artificial intelligence as a continuous process of becoming. IHTAI agents are created with drives that, when combined with sensory input, continually shape and reshape their behaviors over time. An IHTAI agent's nature is inherently fluid and adaptive.
+IHTAI is an attempt to model artificial intelligence as a continuous process of becoming. IHTAI agents are created with drives that, when combined with sensory input, continually shape and reshape their behaviors over time.
