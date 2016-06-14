@@ -1,5 +1,3 @@
-Note: the code in this section is based on the [physics demo/test harness](https://bitbucket.org/chrisnatale/ihtai/src/99f2c2c470705ab0e376ab707c9c31ac0c6a7592/js/physicsdemo.js?at=release_0.011a) that is included in the version 0.011a release branch.
-
 Let's look at a sample instantiation of IHTAI.  
 
 	    var ihtai = new Ihtai({
