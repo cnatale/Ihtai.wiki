@@ -18,7 +18,7 @@ Although the IHTAI agent starts out behaving in an ungainly manner (think of it 
 
 ## [How Does it Work?](#howdoesitwork)
 
-Take a look at the [Getting Started](https://bitbucket.org/chrisnatale/ihtai/wiki/Getting%20Started) section for code samples. Also visit the [library documentation](http://chrisnatale.info/projects/ihtai/docs_v011a/classes/Ihtai.html). What follows is an explanation of the main theoretical components of IHTAI.
+Take a look at the [Getting Started](https://github.com/cnatale/Ihtai/wiki/Getting-Started) section for code samples. Also visit the [library documentation](http://chrisnatale.info/projects/ihtai/docs_v011a/classes/Ihtai.html). What follows is an explanation of the main theoretical components of IHTAI.
 
 ### Clusters
 
