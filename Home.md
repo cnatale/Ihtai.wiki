@@ -6,7 +6,7 @@
 
 IHTAI is an unsupervised online machine learning library which facilitates the development of virtual agents that act based on a combination of preprogrammed reflex behaviors, ideal drive states which the agent constantly strives to better reach, and subjective stimuli experience. Learning is a continuous process, allowing for quick adaptation to changes in environment. Instead of supplying an agent with prior data like in most machine learning approaches, an IHTAI agent continually collects its own prior data in a manner similar to a biological organism.
 
-One can think of IHTAI as body-agnostic. For a developer, this means that you program an agent's drives, set ideal values for those drives, and IHTAI will develop emergent behaviors on its own to best reach those drive goals.
+For a developer, this means that you program an agent's drives, set ideal values for those drives, and IHTAI will develop emergent behaviors on its own to best reach those drive goals.
 
 **Update(7/20/15)**: I've also started a YouTube channel showcasing experiments performed with IHTAI, available at https://youtu.be/6cpIdHlsQEY?list=PLvKPARrybGuJtQ7nXthuTvhda1FTn_fQF.
 
