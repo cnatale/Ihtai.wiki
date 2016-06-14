@@ -1,6 +1,6 @@
 # IHTAI: Integrated Hierarchical-Temporal Artificial Intelligence
 
-# Create Virtual Minds in Your Browser
+## Create Virtual Minds in Your Browser
 
 ## What Does it Do?
 
