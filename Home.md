@@ -35,10 +35,6 @@ For a unique experience (as represented by a cluster), the memorizer builds a hi
 
 The end state with the lowest score (closest to the ideal state) for a particular stimuli combination is selected. The action an agent carried out after its current state on the path to this lowest score DIOS is returned. Thus, an IHTAI agent is able to act in a way that, based on its experience, will most likely lead to the lowest possible drive state. This information is stored in a min-heap keyed on scores, allowing for quick access.
 
-### Imagination
-
-Without something to cause an agent to attempt new output drive states beyond what it learns from reflexes, behaviors would be quite limited. An imagination algorithm (currently named 'daydream') accomplishes this. It works by selecting a random cluster and passing this into the memorizer, instead of the actual cluster that would be selected based on the agent's sensory experience. If the random cluster hasn't been acted on in this situation before, or if its memorizer.query() square distance response is less than the actual sensory experience counterpart, the agent tries the new behavior.
-
 ## [Theory](#theory)
 IHTAI is an attempt to model artificial intelligence as a continuous process of becoming. This is a very different way of conceptualizing intelligent agents than found in mainstream thought. Typically, agents are conceived as atomic actors with static traits. In contrast, IHTAI agents are created with drives that, when combined with sensory input, continually shape and reshape their behaviors over time. An IHTAI agent's nature is inherently fluid and adaptive.
 
